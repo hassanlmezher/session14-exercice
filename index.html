@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="cart-container">
+    <div class="cart">
+      <h2>ORDER <span id="edit-cart">EDIT CART</span></h2>
+      <div id="cart-items"></div>
+      <div class="summary">
+        <div class="row">
+          <span>Subtotal</span>
+          <span id="subtotal">$0.00</span>
+        </div>
+        <div class="row">
+          <span>Shipping</span>
+          <span id="shipping">$10.00</span>
+        </div>
+        <div class="row total">
+          <span>Total</span>
+          <span id="total">$0.00</span>
+        </div>
+        <button id="checkout">PROCEED TO CHECKOUT</button>
+      </div>
+    </div>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>
